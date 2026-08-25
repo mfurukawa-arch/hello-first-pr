@@ -1,6 +1,6 @@
 # Hello First PR
 
-This is a smal practice project for learning how to open a pull request on GitHub.
+This is a small practice project for learning how to open a pull request on GitHub.
 
 ## What it does
 
